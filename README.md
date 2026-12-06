@@ -1,6 +1,6 @@
 # Prévision probabiliste de la production solaire (Sujet 9 — Énergie)
 
-Projet de groupe — Probabilistic Machine Learning and Uncertainty Quantification (MSc2 AI, ECE Paris, 2026–2027)
+Projet de groupe — Probabilistic Machine Learning and Uncertainty Quantification (MSc2 IA, ECE Paris, 2026–2027)
 Groupe : Ines Lylia ZERDANI, Sidi HAMADI, Patrick Yvan EYIKE, Philémon VITTET
 
 ## Objectif
